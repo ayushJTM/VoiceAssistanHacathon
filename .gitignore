@@ -1,0 +1,11 @@
+# Ignore local data storage logs generated during testing
+assistant_logs.csv
+tasks.csv
+notes.txt
+
+# Ignore your test audio files
+*.wav
+
+# Ignore Python cache folders
+__pycache__/
+*.pyc
